@@ -1,0 +1,1475 @@
+{
+  "storeNotice": "Demonstration Catalogue Notice: All listings, illustrative INR (₹) prices, discounts, ratings, and specifications are sample demonstration entries. Actual brand specifications and current market prices can be updated anytime using the Admin Catalogue Editor.",
+  "categories": [
+    "Smartphones",
+    "Laptops",
+    "Smartwatches",
+    "Earphones",
+    "Headphones",
+    "Tablets",
+    "Bluetooth Speakers",
+    "Power Banks",
+    "Chargers",
+    "Electronics Accessories"
+  ],
+  "indianBrands": [
+    {
+      "name": "Primebook",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Laptops"],
+      "summary": "Indian education-focused laptop brand built for students and coding learners."
+    },
+    {
+      "name": "Micromax",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Smartphones", "Laptops", "Tablets"],
+      "summary": "Indian consumer electronics brand offering budget computing and mobile devices."
+    },
+    {
+      "name": "iBall",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Laptops", "Tablets", "Electronics Accessories"],
+      "summary": "Indian technology hardware brand known for affordable tablets, laptops, and peripherals."
+    },
+    {
+      "name": "RDP",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Laptops"],
+      "summary": "Hyderabad-based Indian computing brand producing thin-and-light laptops."
+    },
+    {
+      "name": "boAt",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Smartwatches", "Earphones", "Headphones", "Bluetooth Speakers"],
+      "summary": "Indian audio and wearable lifestyle brand popular across youth and commuters."
+    },
+    {
+      "name": "Noise",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Smartwatches", "Earphones", "Headphones"],
+      "summary": "Indian connected lifestyle brand specialising in smartwatches and TWS audio."
+    },
+    {
+      "name": "Fire-Boltt",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Smartwatches"],
+      "summary": "Indian wearable tech brand offering AMOLED and calling smartwatches."
+    },
+    {
+      "name": "Fastrack",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Smartwatches"],
+      "summary": "Indian youth lifestyle brand under Titan offering fitness and everyday smartwatches."
+    },
+    {
+      "name": "Boult",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Earphones", "Headphones"],
+      "summary": "Indian audio brand designed for bass-rich wireless earphones and headsets."
+    },
+    {
+      "name": "Mivi",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Earphones", "Bluetooth Speakers"],
+      "summary": "Hyderabad-headquartered Indian electronics brand with domestic audio manufacturing."
+    },
+    {
+      "name": "Zebronics",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Headphones", "Bluetooth Speakers", "Electronics Accessories"],
+      "summary": "Chennai-headquartered Indian IT peripherals, audio, and accessory brand."
+    },
+    {
+      "name": "Portronics",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Power Banks", "Chargers", "Electronics Accessories"],
+      "summary": "Indian portable gadget brand offering power banks, hubs, and desk accessories."
+    },
+    {
+      "name": "Ambrane",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Power Banks", "Chargers"],
+      "summary": "Indian mobile power and charging brand known for Make-in-India power banks."
+    },
+    {
+      "name": "Syska",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Power Banks", "Chargers", "Electronics Accessories"],
+      "summary": "Indian electrical and consumer accessories brand."
+    },
+    {
+      "name": "URBN",
+      "origin": "indian",
+      "country": "India",
+      "categories": ["Power Banks", "Chargers"],
+      "summary": "Indian fast-charging power bank and compact GaN adapter brand."
+    }
+  ],
+  "internationalBrands": [
+    {
+      "name": "Apple",
+      "origin": "international",
+      "country": "USA",
+      "categories": ["Smartphones", "Laptops", "Tablets"],
+      "summary": "International US brand (iPhone & MacBook) widely sold in India."
+    },
+    {
+      "name": "Samsung",
+      "origin": "international",
+      "country": "South Korea",
+      "categories": ["Smartphones", "Tablets", "Smartwatches"],
+      "summary": "South Korean global electronics brand with major presence in India."
+    },
+    {
+      "name": "Xiaomi",
+      "origin": "international",
+      "country": "China",
+      "categories": ["Smartphones", "Power Banks"],
+      "summary": "Chinese consumer electronics brand (including Redmi series) available in India."
+    },
+    {
+      "name": "OnePlus",
+      "origin": "international",
+      "country": "China",
+      "categories": ["Smartphones", "Earphones"],
+      "summary": "International smartphone and audio brand popular in India's mid-to-premium segment."
+    },
+    {
+      "name": "OPPO",
+      "origin": "international",
+      "country": "China",
+      "categories": ["Smartphones"],
+      "summary": "International camera-focused smartphone brand sold across India."
+    },
+    {
+      "name": "vivo",
+      "origin": "international",
+      "country": "China",
+      "categories": ["Smartphones"],
+      "summary": "International smartphone brand with wide retail availability in India."
+    },
+    {
+      "name": "HP",
+      "origin": "international",
+      "country": "USA",
+      "categories": ["Laptops"],
+      "summary": "American computing brand offering student and enterprise laptops in India."
+    },
+    {
+      "name": "Dell",
+      "origin": "international",
+      "country": "USA",
+      "categories": ["Laptops"],
+      "summary": "American PC manufacturer popular among Indian developers and professionals."
+    },
+    {
+      "name": "Lenovo",
+      "origin": "international",
+      "country": "China",
+      "categories": ["Laptops", "Tablets"],
+      "summary": "Global PC and tablet brand operating extensively in India."
+    },
+    {
+      "name": "ASUS",
+      "origin": "international",
+      "country": "Taiwan",
+      "categories": ["Laptops"],
+      "summary": "Taiwanese hardware brand known in India for ultrabooks and creator laptops."
+    },
+    {
+      "name": "Acer",
+      "origin": "international",
+      "country": "Taiwan",
+      "categories": ["Laptops"],
+      "summary": "Taiwanese PC brand offering value and everyday laptops in India."
+    }
+  ],
+  "products": [
+    {
+      "id": "BG-LAP-01",
+      "name": "Primebook Student Edition 11 (Demo Listing)",
+      "brand": "Primebook",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Laptops",
+      "visualVariant": "laptop-frost",
+      "accentColor": "#1E3A8A",
+      "priceInr": 14990,
+      "originalPriceInr": 16990,
+      "discountPercent": 12,
+      "ram": "4 GB LPDDR4 (Demo)",
+      "storage": "128 GB eMMC (Demo)",
+      "batteryCapacity": "4000 mAh · Up to 8 hrs (Demo)",
+      "displayInfo": "11.6-inch HD Anti-Glare IPS",
+      "specifications": {
+        "Operating System": "PrimeOS Learning Desktop (Demo)",
+        "Processor": "Octa-Core Entry ARM SoC (Demo)",
+        "Weight": "1.06 kg",
+        "Ports": "2x USB-A, Mini-HDMI, MicroSD, 3.5mm Jack"
+      },
+      "description": "Demonstration entry for an Indian-origin student laptop designed for school assignments, web browsing, and introductory coding.",
+      "features": [
+        "Lightweight 1.06 kg student backpack design",
+        "Expandable MicroSD storage slot",
+        "Multi-window desktop learning layout"
+      ],
+      "pros": [
+        "Very accessible demonstration price under ₹15,000",
+        "Indian-origin brand tailored for student study"
+      ],
+      "cons": [
+        "4 GB RAM is suited for light study rather than heavy IDEs",
+        "Compact 11.6-inch screen"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.2,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["students"]
+    },
+    {
+      "id": "BG-LAP-02",
+      "name": "RDP ThinBook Study 14 (Demo Listing)",
+      "brand": "RDP",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Laptops",
+      "visualVariant": "laptop-silver",
+      "accentColor": "#334155",
+      "priceInr": 21999,
+      "originalPriceInr": 24999,
+      "discountPercent": 12,
+      "ram": "8 GB DDR4 (Demo)",
+      "storage": "256 GB SSD (Demo)",
+      "batteryCapacity": "5000 mAh · Up to 7 hrs (Demo)",
+      "displayInfo": "14.1-inch Full HD IPS Display",
+      "specifications": {
+        "Operating System": "Desktop OS Compatible (Demo)",
+        "Processor": "Quad-Core Value x86 CPU (Demo)",
+        "Weight": "1.35 kg",
+        "Ports": "USB-C, 2x USB 3.0, HDMI"
+      },
+      "description": "Sample listing for an Indian computing brand thin-and-light laptop suited for college documentation, spreadsheets, and online classes.",
+      "features": [
+        "Full HD 14.1-inch classroom screen",
+        "256 GB SSD for quick boot times",
+        "Full-size island keyboard"
+      ],
+      "pros": [
+        "Indian-origin brand with 8 GB RAM and SSD under ₹22,000",
+        "Slim 1.35 kg travel weight"
+      ],
+      "cons": [
+        "Integrated graphics not designed for 3D rendering",
+        "Plastic chassis construction"
+      ],
+      "warranty": "1 Year Sample Store Warranty",
+      "availability": "In Stock",
+      "rating": 4.0,
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": true,
+      "newArrival": true,
+      "recommendedFor": ["students", "general"]
+    },
+    {
+      "id": "BG-LAP-03",
+      "name": "Micromax ComputeBook 15 (Demo Listing)",
+      "brand": "Micromax",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Laptops",
+      "visualVariant": "laptop-graphite",
+      "accentColor": "#0F172A",
+      "priceInr": 26499,
+      "ram": "8 GB DDR4 (Demo)",
+      "storage": "512 GB NVMe SSD (Demo)",
+      "batteryCapacity": "45 Whr Battery (Demo)",
+      "displayInfo": "15.6-inch Full HD Anti-Glare LED",
+      "specifications": {
+        "Processor": "Dual/Quad Core Demo Office CPU",
+        "Weight": "1.62 kg",
+        "Connectivity": "Dual-Band Wi-Fi · Bluetooth 5.0 · Ethernet"
+      },
+      "description": "Demonstration office and BCA coursework laptop from an Indian brand featuring a numeric keypad and 512 GB SSD.",
+      "features": [
+        "Dedicated numeric keypad for accounting",
+        "512 GB NVMe SSD storage",
+        "Webcam privacy slider"
+      ],
+      "pros": [
+        "Large 15.6-inch workspace screen and 512 GB SSD",
+        "Budget-friendly Indian brand option"
+      ],
+      "cons": [
+        "Heavier 1.62 kg footprint",
+        "Standard 60Hz panel"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "Limited Stock",
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": false,
+      "newArrival": false,
+      "recommendedFor": ["students", "general"]
+    },
+    {
+      "id": "BG-LAP-04",
+      "name": "Apple MacBook Air Demo 13 (International Brand)",
+      "brand": "Apple",
+      "brandOrigin": "international",
+      "brandCountry": "USA",
+      "category": "Laptops",
+      "image": "/src/assets/images/product_laptop_ultrabook_1796994149417.jpg",
+      "visualVariant": "laptop-silver",
+      "accentColor": "#475569",
+      "priceInr": 89900,
+      "originalPriceInr": 99900,
+      "discountPercent": 10,
+      "ram": "16 GB Unified Memory (Demo)",
+      "storage": "256 GB SSD (Demo)",
+      "batteryCapacity": "52.6 Whr · Up to 15 hrs (Demo)",
+      "displayInfo": "13.6-inch Liquid Display (Demo)",
+      "specifications": {
+        "Brand Origin": "International (USA) · Sold in India",
+        "Chassis": "Fanless Anodized Aluminum",
+        "Weight": "1.24 kg",
+        "Ports": "2x Thunderbolt USB-C, MagSafe Demo Port, Audio Jack"
+      },
+      "description": "Demonstration entry for an international ultrabook popular in India for software engineering, design, and long battery endurance.",
+      "features": [
+        "Silent fanless aluminum unibody",
+        "All-day demonstration battery endurance",
+        "High-DPI display clarity"
+      ],
+      "pros": [
+        "Long battery life and 16 GB unified memory",
+        "Compact 1.24 kg build"
+      ],
+      "cons": [
+        "High premium price near ₹90,000",
+        "Limited to 2 USB-C ports without a hub"
+      ],
+      "warranty": "1 Year International Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.8,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": false,
+      "newArrival": true,
+      "recommendedFor": ["professionals"]
+    },
+    {
+      "id": "BG-LAP-05",
+      "name": "HP Pavilion Work 15 Demo (International Brand)",
+      "brand": "HP",
+      "brandOrigin": "international",
+      "brandCountry": "USA",
+      "category": "Laptops",
+      "visualVariant": "laptop-silver",
+      "accentColor": "#1D4ED8",
+      "priceInr": 54990,
+      "originalPriceInr": 62990,
+      "discountPercent": 13,
+      "ram": "16 GB DDR4 (Demo)",
+      "storage": "512 GB NVMe SSD (Demo)",
+      "batteryCapacity": "41 Whr Fast-Charge (Demo)",
+      "displayInfo": "15.6-inch Full HD IPS Micro-Edge",
+      "specifications": {
+        "Brand Origin": "International (USA) · Sold in India",
+        "Processor": "Multi-Core Performance Demo CPU",
+        "Weight": "1.74 kg",
+        "Ports": "USB-C, 2x USB-A, HDMI 2.1"
+      },
+      "description": "Sample listing representing an international productivity laptop widely used by Indian college students and office professionals.",
+      "features": [
+        "16 GB RAM for multitasking and IDEs",
+        "512 GB NVMe SSD storage",
+        "Backlit keyboard"
+      ],
+      "pros": [
+        "Balanced 16 GB / 512 GB configuration for coding",
+        "Wide India service network (demo reference)"
+      ],
+      "cons": [
+        "Moderate battery capacity",
+        "1.74 kg weight"
+      ],
+      "warranty": "1 Year Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.5,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["students", "professionals"]
+    },
+    {
+      "id": "BG-LAP-06",
+      "name": "Dell / Lenovo / ASUS / Acer Demo Comparison Slot",
+      "brand": "Dell",
+      "brandOrigin": "international",
+      "brandCountry": "USA",
+      "category": "Laptops",
+      "visualVariant": "laptop-graphite",
+      "accentColor": "#0F172A",
+      "priceInr": 46990,
+      "ram": "8 GB DDR4 (Demo)",
+      "storage": "512 GB SSD (Demo)",
+      "batteryCapacity": "45 Whr (Demo)",
+      "displayInfo": "15.6-inch Full HD ComfortView (Demo)",
+      "specifications": {
+        "Brand Origin": "International (USA) · Sold in India",
+        "Weight": "1.66 kg",
+        "Connectivity": "Wi-Fi 6 · HDMI · USB-C"
+      },
+      "description": "Demonstration everyday business-class laptop listing from an international brand available across Indian retail channels.",
+      "features": [
+        "Anti-glare 15.6-inch work panel",
+        "512 GB solid-state drive",
+        "Durable hinge design"
+      ],
+      "pros": [
+        "Reliable everyday typing and office performance",
+        "512 GB SSD included"
+      ],
+      "cons": [
+        "8 GB base RAM for heavy virtual machines",
+        "Not an Indian-origin brand"
+      ],
+      "warranty": "1 Year Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.3,
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": false,
+      "newArrival": false,
+      "recommendedFor": ["professionals", "students"]
+    },
+    {
+      "id": "BG-MOB-01",
+      "name": "Samsung Galaxy Mid-5G Demo (International Brand)",
+      "brand": "Samsung",
+      "brandOrigin": "international",
+      "brandCountry": "South Korea",
+      "category": "Smartphones",
+      "image": "/src/assets/images/product_mobile_flagship_1796994149240.jpg",
+      "visualVariant": "phone-obsidian",
+      "accentColor": "#1E293B",
+      "priceInr": 24999,
+      "originalPriceInr": 28999,
+      "discountPercent": 14,
+      "ram": "8 GB RAM (Demo)",
+      "storage": "128 GB Storage (Demo)",
+      "batteryCapacity": "5000 mAh (Demo)",
+      "displayInfo": "6.6-inch Full HD+ AMOLED 120Hz (Demo)",
+      "specifications": {
+        "Brand Origin": "International (South Korea) · Sold in India",
+        "Camera": "50 MP OIS Triple Rear Demo Setup",
+        "Network": "5G Dual SIM · NFC · USB-C"
+      },
+      "description": "Sample listing for a popular South Korean 5G smartphone available in India with AMOLED display and 5000 mAh battery.",
+      "features": [
+        "120Hz AMOLED display",
+        "5000 mAh all-day battery",
+        "Multi-year OS update promise (demo note)"
+      ],
+      "pros": [
+        "Vibrant 120Hz AMOLED screen",
+        "Balanced mid-range pricing under ₹25,000"
+      ],
+      "cons": [
+        "Charger adapter often sold separately (demo note)",
+        "International brand (not Indian-origin)"
+      ],
+      "warranty": "1 Year International Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.6,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["general", "students", "professionals"]
+    },
+    {
+      "id": "BG-MOB-02",
+      "name": "Apple iPhone Flagship Demo (International Brand)",
+      "brand": "Apple",
+      "brandOrigin": "international",
+      "brandCountry": "USA",
+      "category": "Smartphones",
+      "visualVariant": "phone-obsidian",
+      "accentColor": "#0F172A",
+      "priceInr": 72900,
+      "originalPriceInr": 79900,
+      "discountPercent": 9,
+      "ram": "8 GB RAM (Demo)",
+      "storage": "128 GB Storage (Demo)",
+      "batteryCapacity": "3500 mAh Class (Demo)",
+      "displayInfo": "6.1-inch OLED Super Retina Demo",
+      "specifications": {
+        "Brand Origin": "International (USA) · Sold in India",
+        "Camera": "48 MP Dual System (Demo)",
+        "Port": "USB-C · MagSafe · IP68"
+      },
+      "description": "Demonstration entry for an international flagship smartphone widely sold in India, featuring OLED display and video recording.",
+      "features": [
+        "Compact 6.1-inch aerospace aluminum frame",
+        "IP68 water and dust resistance",
+        "USB-C charging port"
+      ],
+      "pros": [
+        "Flagship camera consistency and long software support",
+        "Compact one-handed ergonomics"
+      ],
+      "cons": [
+        "Premium price above ₹70,000",
+        "60Hz display on base demo model"
+      ],
+      "warranty": "1 Year International Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.8,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": false,
+      "newArrival": true,
+      "recommendedFor": ["professionals"]
+    },
+    {
+      "id": "BG-MOB-03",
+      "name": "Xiaomi Redmi Value 5G Demo (International Brand)",
+      "brand": "Xiaomi",
+      "brandOrigin": "international",
+      "brandCountry": "China",
+      "category": "Smartphones",
+      "visualVariant": "phone-cobalt",
+      "accentColor": "#2563EB",
+      "priceInr": 13999,
+      "originalPriceInr": 16999,
+      "discountPercent": 18,
+      "ram": "6 GB RAM (Demo)",
+      "storage": "128 GB Storage (Demo)",
+      "batteryCapacity": "5000 mAh · 33W (Demo)",
+      "displayInfo": "6.67-inch Full HD+ 120Hz LCD (Demo)",
+      "specifications": {
+        "Brand Origin": "International (China) · Sold in India",
+        "Camera": "50 MP Dual Rear (Demo)",
+        "Connectivity": "5G · 3.5mm Audio Jack · IR Blaster"
+      },
+      "description": "Demonstration listing for a budget 5G smartphone from Xiaomi/Redmi popular with students across India.",
+      "features": [
+        "5G connectivity under ₹14,000",
+        "33W fast charger included in demo box",
+        "Side fingerprint sensor"
+      ],
+      "pros": [
+        "Strong value under ₹15,000 with 128 GB storage",
+        "Large 5000 mAh battery"
+      ],
+      "cons": [
+        "LCD screen instead of AMOLED",
+        "International brand (not Indian-origin)"
+      ],
+      "warranty": "1 Year Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.3,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["students", "general"]
+    },
+    {
+      "id": "BG-MOB-04",
+      "name": "OnePlus Nord-Class 5G Demo (International Brand)",
+      "brand": "OnePlus",
+      "brandOrigin": "international",
+      "brandCountry": "China",
+      "category": "Smartphones",
+      "visualVariant": "phone-sage",
+      "accentColor": "#0F766E",
+      "priceInr": 27999,
+      "ram": "8 GB RAM (Demo)",
+      "storage": "256 GB Storage (Demo)",
+      "batteryCapacity": "5500 mAh · Fast Charge (Demo)",
+      "displayInfo": "6.7-inch 120Hz AMOLED (Demo)",
+      "specifications": {
+        "Brand Origin": "International (China) · Sold in India",
+        "Camera": "50 MP Sony Sensor Demo",
+        "Audio": "Dual Stereo Speakers"
+      },
+      "description": "Sample listing representing an international upper-mid-range 5G smartphone sold in India with 256 GB storage.",
+      "features": [
+        "256 GB fast storage",
+        "5500 mAh high-capacity battery",
+        "Clean gesture interface"
+      ],
+      "pros": [
+        "256 GB storage and 5500 mAh battery",
+        "Fast charging convenience"
+      ],
+      "cons": [
+        "No 3.5mm headphone jack",
+        "International brand (China origin)"
+      ],
+      "warranty": "1 Year Demo Warranty",
+      "availability": "Limited Stock",
+      "rating": 4.5,
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": false,
+      "newArrival": true,
+      "recommendedFor": ["professionals", "general"]
+    },
+    {
+      "id": "BG-WAT-01",
+      "name": "boAt Wave Call AMOLED Smartwatch (Demo Listing)",
+      "brand": "boAt",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Smartwatches",
+      "visualVariant": "watch-square",
+      "accentColor": "#EA580C",
+      "priceInr": 2499,
+      "originalPriceInr": 4999,
+      "discountPercent": 50,
+      "ram": "Embedded RTOS",
+      "storage": "Watch Faces & Call Logs",
+      "batteryCapacity": "300 mAh · Up to 7 Days (Demo)",
+      "displayInfo": "1.78-inch Square AMOLED (Demo)",
+      "specifications": {
+        "Brand Origin": "Indian Brand (boAt)",
+        "Calling": "Bluetooth Calling with Built-in Mic",
+        "Water Resistance": "IP68 Dust & Splash Resistant",
+        "Sensors": "Heart Rate, SpO2, Sleep & Step Tracking"
+      },
+      "description": "Sample smartwatch entry from Indian brand boAt featuring Bluetooth calling and a bright square AMOLED display under ₹2,500.",
+      "features": [
+        "One-tap Bluetooth calling from wrist",
+        "100+ cloud watch faces (demo)",
+        "IP68 splash resistance"
+      ],
+      "pros": [
+        "AMOLED display and Bluetooth calling at ₹2,499",
+        "Indian-origin lifestyle brand"
+      ],
+      "cons": [
+        "No standalone built-in GPS",
+        "Proprietary RTOS without third-party apps"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.3,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["students", "general"]
+    },
+    {
+      "id": "BG-WAT-02",
+      "name": "Noise ColorFit Pro Titanium Demo (Demo Listing)",
+      "brand": "Noise",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Smartwatches",
+      "image": "/src/assets/images/product_smartwatch_titanium_1796994150366.jpg",
+      "visualVariant": "watch-titanium",
+      "accentColor": "#1E3A8A",
+      "priceInr": 3999,
+      "originalPriceInr": 5999,
+      "discountPercent": 33,
+      "ram": "Embedded RTOS",
+      "storage": "128 MB Local UI Storage",
+      "batteryCapacity": "320 mAh · Up to 7 Days (Demo)",
+      "displayInfo": "1.43-inch Round AMOLED Always-On",
+      "specifications": {
+        "Brand Origin": "Indian Brand (Noise)",
+        "Build": "Metallic Alloy Bezel + Nylon/Silicone Strap",
+        "Water Rating": "IP68",
+        "Compatibility": "Android & iOS NoiseFit App (Demo)"
+      },
+      "description": "Sample circular metallic smartwatch from Indian brand Noise with always-on AMOLED display and wellness tracking.",
+      "features": [
+        "Functional rotating crown dial",
+        "Always-on AMOLED display mode",
+        "24x7 heart rate and stress alerts"
+      ],
+      "pros": [
+        "Classic round watch look with metallic bezel",
+        "Great value Indian brand wearable under ₹4,000"
+      ],
+      "cons": [
+        "Always-on mode reduces battery to ~3 days",
+        "Uses phone GPS for outdoor routes"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.4,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": true,
+      "recommendedFor": ["professionals", "students", "general"]
+    },
+    {
+      "id": "BG-WAT-03",
+      "name": "Fire-Boltt / Fastrack Rugged Fitness Watch (Demo Listing)",
+      "brand": "Fire-Boltt",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Smartwatches",
+      "visualVariant": "watch-band",
+      "accentColor": "#0D9488",
+      "priceInr": 1999,
+      "originalPriceInr": 3499,
+      "discountPercent": 43,
+      "ram": "Embedded RTOS",
+      "storage": "Onboard Activity Sync",
+      "batteryCapacity": "280 mAh · Up to 8 Days (Demo)",
+      "displayInfo": "1.85-inch HD TFT Curved Glass (Demo)",
+      "specifications": {
+        "Brand Origin": "Indian Brand (Fire-Boltt)",
+        "Modes": "120+ Sports Modes (Demo)",
+        "Water Rating": "IP67"
+      },
+      "description": "Budget Indian-brand fitness smartwatch demonstration listing with large readable dial and calling support under ₹2,000.",
+      "features": [
+        "Large 1.85-inch readable notification screen",
+        "Voice assistant pass-through",
+        "Multi-sport tracking"
+      ],
+      "pros": [
+        "Affordable under ₹2,000",
+        "Large screen easy to read outdoors"
+      ],
+      "cons": [
+        "TFT LCD instead of AMOLED",
+        "Bulky case on smaller wrists"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.1,
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["students", "general"]
+    },
+    {
+      "id": "BG-EAR-01",
+      "name": "boAt Airdopes ANC Pro TWS (Demo Listing)",
+      "brand": "boAt",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Earphones",
+      "visualVariant": "earbuds-tws",
+      "accentColor": "#EA580C",
+      "priceInr": 1799,
+      "originalPriceInr": 3490,
+      "discountPercent": 48,
+      "ram": "N/A (Audio Hardware)",
+      "storage": "N/A",
+      "batteryCapacity": "400 mAh Case · 40 hrs Total (Demo)",
+      "displayInfo": "LED Case Battery Indicator",
+      "specifications": {
+        "Brand Origin": "Indian Brand (boAt)",
+        "Drivers": "13 mm Dynamic Drivers",
+        "Low Latency": "50ms Beast Mode (Demo)",
+        "Water Rating": "IPX5 Sweat Resistant"
+      },
+      "description": "Demonstration entry for Indian brand boAt true wireless earbuds with 40-hour total playback and low-latency mode.",
+      "features": [
+        "Fast USB-C 10-min charge = 120 min playback (demo)",
+        "Quad-mic ENx call clarity",
+        "IPX5 workout splash protection"
+      ],
+      "pros": [
+        "Under ₹1,800 with 40-hour combined battery",
+        "Indian brand audio tuning"
+      ],
+      "cons": [
+        "No wireless case charging",
+        "Glossy plastic case attracts minor scuffs"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.3,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["students", "general"]
+    },
+    {
+      "id": "BG-EAR-02",
+      "name": "Boult Audio Z-Series TWS (Demo Listing)",
+      "brand": "Boult",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Earphones",
+      "visualVariant": "earbuds-tws",
+      "accentColor": "#1E3A8A",
+      "priceInr": 1299,
+      "originalPriceInr": 2499,
+      "discountPercent": 48,
+      "ram": "N/A",
+      "storage": "N/A",
+      "batteryCapacity": "350 mAh Case · 32 hrs Total (Demo)",
+      "displayInfo": "Single LED Status Dot",
+      "specifications": {
+        "Brand Origin": "Indian Brand (Boult)",
+        "Drivers": "10 mm BoomX Bass Drivers (Demo)",
+        "Connectivity": "Bluetooth 5.3 · USB-C"
+      },
+      "description": "Affordable Indian-origin true wireless earphones listing designed for college commuters and daily podcasts.",
+      "features": [
+        "Bluetooth 5.3 instant lid pairing",
+        "IPX5 water resistance",
+        "Lightweight pocket pebble case"
+      ],
+      "pros": [
+        "Budget-friendly ₹1,299 Indian brand TWS",
+        "Compact pocket carry"
+      ],
+      "cons": [
+        "Basic passive noise isolation only",
+        "No companion EQ mobile app"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.1,
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": true,
+      "newArrival": true,
+      "recommendedFor": ["students", "general"]
+    },
+    {
+      "id": "BG-EAR-03",
+      "name": "Mivi DuoPods Make-in-India TWS (Demo Listing)",
+      "brand": "Mivi",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Earphones",
+      "visualVariant": "earbuds-tws",
+      "accentColor": "#0F766E",
+      "priceInr": 1499,
+      "ram": "N/A",
+      "storage": "N/A",
+      "batteryCapacity": "400 mAh Case · 45 hrs Total (Demo)",
+      "displayInfo": "Digital Battery Readout",
+      "specifications": {
+        "Brand Origin": "Indian Brand (Mivi)",
+        "Drivers": "13 mm Electroplated Drivers",
+        "Origin Note": "Designed & Assembled in India (Demo)"
+      },
+      "description": "Sample TWS earphone listing from Hyderabad-based Indian brand Mivi with long battery endurance.",
+      "features": [
+        "45-hour total case + bud playback",
+        "Touch playback controls",
+        "Dual MEMS call microphones"
+      ],
+      "pros": [
+        "Long 45-hour total playback under ₹1,500",
+        "Proudly Indian audio brand"
+      ],
+      "cons": [
+        "No multipoint Bluetooth connection",
+        "No active noise cancellation"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": false,
+      "newArrival": true,
+      "recommendedFor": ["students", "general"]
+    },
+    {
+      "id": "BG-HDP-01",
+      "name": "Noise / boAt Studio ANC Over-Ear Headphones (Demo Listing)",
+      "brand": "Noise",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Headphones",
+      "image": "/src/assets/images/product_headphones_studio_1796994150540.jpg",
+      "visualVariant": "headphones-overear",
+      "accentColor": "#334155",
+      "priceInr": 4499,
+      "originalPriceInr": 6999,
+      "discountPercent": 36,
+      "ram": "N/A",
+      "storage": "N/A",
+      "batteryCapacity": "600 mAh · Up to 50 hrs (Demo)",
+      "displayInfo": "N/A (Tactile Physical Controls)",
+      "specifications": {
+        "Brand Origin": "Indian Brand (Noise)",
+        "Drivers": "40 mm Neodymium",
+        "ANC": "Hybrid Active Noise Cancellation up to 40 dB (Demo)",
+        "Connectivity": "Bluetooth 5.3 Dual Pairing + 3.5mm AUX"
+      },
+      "description": "Demonstration over-ear wireless ANC headphones from Indian brand Noise for quiet coding, travel, and online lectures.",
+      "features": [
+        "50-hour battery life with ANC off",
+        "Dual-device laptop + phone pairing",
+        "Wired 3.5mm AUX backup cable"
+      ],
+      "pros": [
+        "Hybrid ANC and dual pairing under ₹4,500",
+        "Memory foam earcups for long study sessions"
+      ],
+      "cons": [
+        "Warm on ears in humid summer weather",
+        "Carrying pouch instead of hard shell"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.4,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": true,
+      "recommendedFor": ["professionals", "students", "general"]
+    },
+    {
+      "id": "BG-HDP-02",
+      "name": "Zebronics Thunder Wireless On-Ear (Demo Listing)",
+      "brand": "Zebronics",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Headphones",
+      "visualVariant": "headphones-wired",
+      "accentColor": "#1E293B",
+      "priceInr": 899,
+      "originalPriceInr": 1399,
+      "discountPercent": 36,
+      "ram": "N/A",
+      "storage": "MicroSD Slot Supported",
+      "batteryCapacity": "Up to 45 hrs Playback (Demo)",
+      "displayInfo": "LED Pairing Indicator",
+      "specifications": {
+        "Brand Origin": "Indian Brand (Zebronics)",
+        "Drivers": "40 mm",
+        "Connectivity": "Bluetooth + AUX + Built-in FM & MicroSD"
+      },
+      "description": "Ultra-affordable Indian-brand wireless headphone demonstration listing under ₹1,000 for everyday classes and calls.",
+      "features": [
+        "Built-in MicroSD card playback",
+        "Foldable headband cups",
+        "USB-C charging"
+      ],
+      "pros": [
+        "Priced under ₹900 with 45-hour rated playback",
+        "Supports wired AUX when battery depletes"
+      ],
+      "cons": [
+        "On-ear cups press lightly during multi-hour use",
+        "No active noise cancellation"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.0,
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["students", "general"]
+    },
+    {
+      "id": "BG-TAB-01",
+      "name": "iBall Slide StudyTab 10.1 (Demo Listing)",
+      "brand": "iBall",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Tablets",
+      "visualVariant": "tablet-pro",
+      "accentColor": "#1E3A8A",
+      "priceInr": 12499,
+      "originalPriceInr": 14999,
+      "discountPercent": 17,
+      "ram": "4 GB RAM (Demo)",
+      "storage": "64 GB Expandable (Demo)",
+      "batteryCapacity": "6000 mAh (Demo)",
+      "displayInfo": "10.1-inch Full HD IPS Touch",
+      "specifications": {
+        "Brand Origin": "Indian Brand (iBall)",
+        "Connectivity": "Dual-Band Wi-Fi + 4G VoLTE Demo Slot",
+        "Audio": "Dual Speakers"
+      },
+      "description": "Demonstration entry for an Indian-brand 10.1-inch reading and e-learning tablet with expandable storage.",
+      "features": [
+        "10.1-inch PDF & textbook friendly screen",
+        "6000 mAh battery for full school day",
+        "Expandable storage up to 256 GB"
+      ],
+      "pros": [
+        "Budget Indian-brand tablet under ₹12,500",
+        "Includes 4G SIM slot for study on the go"
+      ],
+      "cons": [
+        "4 GB RAM meant for reading/video rather than heavy multitasking",
+        "Standard 60Hz panel"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.0,
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": false,
+      "newArrival": false,
+      "recommendedFor": ["students", "general"]
+    },
+    {
+      "id": "BG-TAB-02",
+      "name": "Samsung Galaxy Tab S-Lite 11 Demo (International Brand)",
+      "brand": "Samsung",
+      "brandOrigin": "international",
+      "brandCountry": "South Korea",
+      "category": "Tablets",
+      "image": "/src/assets/images/product_electronics_hub_1796994150215.jpg",
+      "visualVariant": "tablet-pro",
+      "accentColor": "#1E293B",
+      "priceInr": 29999,
+      "originalPriceInr": 34999,
+      "discountPercent": 14,
+      "ram": "8 GB RAM (Demo)",
+      "storage": "128 GB Storage (Demo)",
+      "batteryCapacity": "8000 mAh (Demo)",
+      "displayInfo": "11-inch 90Hz WUXGA+ Display",
+      "specifications": {
+        "Brand Origin": "International (South Korea) · Sold in India",
+        "Audio": "Quad Stereo Speakers",
+        "Productivity": "Split-Screen Multitasking + Stylus Ready"
+      },
+      "description": "Sample listing for an international 11-inch multitasking tablet sold in India for note-taking and creative work.",
+      "features": [
+        "Quad speaker array",
+        "8 GB RAM for split-screen study",
+        "Sleek metal unibody"
+      ],
+      "pros": [
+        "Smooth 90Hz 11-inch screen and 8 GB RAM",
+        "8000 mAh battery endurance"
+      ],
+      "cons": [
+        "Higher price than budget Indian tablets",
+        "Keyboard cover sold separately"
+      ],
+      "warranty": "1 Year Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.6,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": true,
+      "recommendedFor": ["students", "professionals"]
+    },
+    {
+      "id": "BG-SPK-01",
+      "name": "Mivi Roam 360 Portable Bluetooth Speaker (Demo Listing)",
+      "brand": "Mivi",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Bluetooth Speakers",
+      "visualVariant": "speaker-cylinder",
+      "accentColor": "#EA580C",
+      "priceInr": 1699,
+      "originalPriceInr": 2999,
+      "discountPercent": 43,
+      "ram": "N/A",
+      "storage": "N/A",
+      "batteryCapacity": "2400 mAh · Up to 18 hrs (Demo)",
+      "displayInfo": "LED Ring Indicator",
+      "specifications": {
+        "Brand Origin": "Indian Brand (Mivi)",
+        "Output": "16W Studio Sound (Demo)",
+        "Protection": "IPX7 Waterproof Body"
+      },
+      "description": "Sample portable Bluetooth speaker from Indian brand Mivi featuring IPX7 waterproofing and 18-hour battery life.",
+      "features": [
+        "IPX7 splash and rain resistant casing",
+        "TWS stereo pair with second unit",
+        "USB-C charging"
+      ],
+      "pros": [
+        "Compact Indian-origin waterproof speaker under ₹1,700",
+        "Long 18-hour battery rating"
+      ],
+      "cons": [
+        "Mono driver unless paired with a second speaker",
+        "No AUX-in port"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.3,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["general", "students"]
+    },
+    {
+      "id": "BG-PBK-01",
+      "name": "Ambrane Stylo 20000mAh 22.5W Power Bank (Demo Listing)",
+      "brand": "Ambrane",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Power Banks",
+      "visualVariant": "powerbank-slim",
+      "accentColor": "#0F172A",
+      "priceInr": 1599,
+      "originalPriceInr": 2499,
+      "discountPercent": 36,
+      "ram": "N/A",
+      "storage": "N/A",
+      "batteryCapacity": "20,000 mAh Lithium Polymer",
+      "displayInfo": "4-LED Battery Percentage Dots",
+      "specifications": {
+        "Brand Origin": "Indian Brand (Ambrane)",
+        "Output": "22.5W PD + QC 3.0 Fast Charge",
+        "Ports": "1x USB-C PD (In/Out) + 2x USB-A"
+      },
+      "description": "Demonstration high-capacity 20,000 mAh power bank from Indian brand Ambrane supporting multi-device fast charging.",
+      "features": [
+        "9-layer chipset surge protection",
+        "Charges up to 3 devices together",
+        "Airline carry-on compliant capacity"
+      ],
+      "pros": [
+        "20,000 mAh capacity under ₹1,600",
+        "Make-in-India demonstration brand"
+      ],
+      "cons": [
+        "Weighs ~410 g due to 20,000 mAh cells",
+        "Takes ~6 hours to recharge fully"
+      ],
+      "warranty": "180 Days Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.4,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["students", "professionals", "general"]
+    },
+    {
+      "id": "BG-PBK-02",
+      "name": "URBN Nano 10000mAh MagSafe Power Bank (Demo Listing)",
+      "brand": "URBN",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Power Banks",
+      "visualVariant": "powerbank-nano",
+      "accentColor": "#1E3A8A",
+      "priceInr": 1399,
+      "ram": "N/A",
+      "storage": "N/A",
+      "batteryCapacity": "10,000 mAh High-Density",
+      "displayInfo": "Digital % Micro Display (Demo)",
+      "specifications": {
+        "Brand Origin": "Indian Brand (URBN)",
+        "Output": "20W USB-C PD + 15W Wireless Snap (Demo)",
+        "Size": "Pocket-Sized Compact Form"
+      },
+      "description": "Compact 10,000 mAh Indian-brand power bank listing built for lightweight daily pockets and wireless charging.",
+      "features": [
+        "Pocket-friendly compact footprint",
+        "20W wired + 15W magnetic wireless output",
+        "Pass-through charging support"
+      ],
+      "pros": [
+        "Ultra-compact daily carry size",
+        "Supports both wired PD and magnetic wireless"
+      ],
+      "cons": [
+        "10,000 mAh provides ~1.5–2 phone charges",
+        "Wireless charging warms slightly"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.2,
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": false,
+      "newArrival": true,
+      "recommendedFor": ["general", "professionals"]
+    },
+    {
+      "id": "BG-CHG-01",
+      "name": "Portronics Adapto 65W GaN Fast Charger (Demo Listing)",
+      "brand": "Portronics",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Chargers",
+      "visualVariant": "charger-gan",
+      "accentColor": "#1E293B",
+      "priceInr": 1999,
+      "originalPriceInr": 2999,
+      "discountPercent": 33,
+      "ram": "N/A",
+      "storage": "N/A",
+      "batteryCapacity": "AC Powered · 65W GaN PD Output",
+      "displayInfo": "N/A",
+      "specifications": {
+        "Brand Origin": "Indian Brand (Portronics)",
+        "Ports": "2x USB-C PD + 1x USB-A",
+        "Plug Standard": "Indian 2-Pin / BIS-Style Demo"
+      },
+      "description": "Compact 65W Gallium Nitride (GaN) charger listing from Indian brand Portronics capable of charging laptops and phones together.",
+      "features": [
+        "Powers USB-C laptops + smartphones from one plug",
+        "Cool-running GaN architecture",
+        "Over-voltage & short-circuit guard"
+      ],
+      "pros": [
+        "Replaces bulky laptop bricks under ₹2,000",
+        "Indian brand compatibility with Indian wall sockets"
+      ],
+      "cons": [
+        "USB-C cable sold separately (demo note)",
+        "Splits wattage when 3 ports are used"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.5,
+      "isDemoData": true,
+      "trending": true,
+      "bestDeal": true,
+      "newArrival": false,
+      "recommendedFor": ["professionals", "students", "general"]
+    },
+    {
+      "id": "BG-ACC-01",
+      "name": "Syska / Zebronics 7-in-1 USB-C Hub & Desk Mouse Kit (Demo)",
+      "brand": "Syska",
+      "brandOrigin": "indian",
+      "brandCountry": "India",
+      "category": "Electronics Accessories",
+      "visualVariant": "hub-usbc",
+      "accentColor": "#475569",
+      "priceInr": 1499,
+      "originalPriceInr": 2199,
+      "discountPercent": 32,
+      "ram": "N/A",
+      "storage": "SD / TF Reader Slots",
+      "batteryCapacity": "Bus Powered + 100W PD Pass-Through",
+      "displayInfo": "4K HDMI Output Support",
+      "specifications": {
+        "Brand Origin": "Indian Brand (Syska)",
+        "Ports": "HDMI 4K, 2x USB 3.0, SD/TF, 100W PD",
+        "Material": "Heat-Dissipating Aluminum Shell"
+      },
+      "description": "Demonstration USB-C multiport expansion accessory from an Indian brand adding HDMI and USB-A ports to slim laptops.",
+      "features": [
+        "Plug-and-play driverless installation",
+        "100W laptop charger pass-through",
+        "Braided stress-relief cable"
+      ],
+      "pros": [
+        "Essential port expansion under ₹1,500",
+        "Sturdy aluminum casing"
+      ],
+      "cons": [
+        "4K HDMI limited to 30Hz (60Hz at 1080p)",
+        "Gets slightly warm under sustained file transfers"
+      ],
+      "warranty": "1 Year Indian Brand Demo Warranty",
+      "availability": "In Stock",
+      "rating": 4.2,
+      "isDemoData": true,
+      "trending": false,
+      "bestDeal": true,
+      "newArrival": true,
+      "recommendedFor": ["professionals", "students"]
+    }
+  ],
+  "policies": [
+    {
+      "id": "delivery",
+      "title": "Pan-India Delivery",
+      "titleKn": "ಪ್ಯಾನ್-ಇಂಡಿಯಾ ವಿತರಣೆ",
+      "summary": "Free standard shipping across India on orders above ₹999; 2–5 business days estimated timeline.",
+      "summaryKn": "₹999 ಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಆರ್ಡರ್‌ಗಳಿಗೆ ಭಾರತದಾದ್ಯಂತ ಉಚಿತ ವಿತರಣೆ; ಅಂದಾಜು 2–5 ಕೆಲಸದ ದಿನಗಳು.",
+      "details": [
+        "Free standard delivery above ₹999 (₹79 flat fee below ₹999).",
+        "Metro Express (Bengaluru, Mumbai, Delhi NCR, Hyderabad, Chennai, Pune): 1–2 business days.",
+        "Every placed order receives a unique BG-ORD tracking ID saved in My Orders."
+      ]
+    },
+    {
+      "id": "returns",
+      "title": "7-Day Replacement & Return Policy",
+      "titleKn": "7-ದಿನಗಳ ಬದಲಾವಣೆ ಮತ್ತು ವಾಪಸಾತಿ ನೀತಿ",
+      "summary": "Eligible unused items in original packaging qualify for a 7-day replacement or refund.",
+      "summaryKn": "ಮೂಲ ಪ್ಯಾಕೇಜಿಂಗ್‌ನಲ್ಲಿರುವ ಬಳಸದ ಉತ್ಪನ್ನಗಳಿಗೆ 7 ದಿನಗಳ ಬದಲಾವಣೆ ಅಥವಾ ಮರುಪಾವತಿ ಲಭ್ಯ.",
+      "details": [
+        "Return window: Within 7 calendar days of delivery.",
+        "Must retain original box, serial number tag, and accessories.",
+        "Refunds process in 3–5 working days."
+      ]
+    },
+    {
+      "id": "warranty",
+      "title": "Indian & International Brand Warranty",
+      "titleKn": "ಭಾರತೀಯ ಮತ್ತು ಅಂತರರಾಷ್ಟ್ರೀಯ ಬ್ರ್ಯಾಂಡ್ ವಾರಂಟಿ",
+      "summary": "Each gadget clearly lists its brand origin and warranty duration (6 months to 1 year).",
+      "summaryKn": "ಪ್ರತಿ ಗ್ಯಾಜೆಟ್ ತನ್ನ ಬ್ರ್ಯಾಂಡ್ ಮೂಲ ಮತ್ತು ವಾರಂಟಿ ಅವಧಿಯನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ತೋರಿಸುತ್ತದೆ.",
+      "details": [
+        "Covers manufacturing hardware defects under standard usage.",
+        "Excludes physical breakage, liquid ingress beyond IP rating, or third-party tampering.",
+        "Warranty details are printed on your order confirmation summary."
+      ]
+    },
+    {
+      "id": "cancellation",
+      "title": "Order Placement & Cancellation",
+      "titleKn": "ಆರ್ಡರ್ ಮತ್ತು ರದ್ದತಿ ಸುರಕ್ಷತೆ",
+      "summary": "Place orders via Cart Checkout or Order Now, and cancel confirmed orders anytime in My Orders.",
+      "summaryKn": "ಕಾರ್ಟ್ ಚೆಕ್‌ಔಟ್ ಮೂಲಕ ಆರ್ಡರ್ ಮಾಡಿ ಮತ್ತು My Orders ನಲ್ಲಿ ರದ್ದುಗೊಳಿಸಿ.",
+      "details": [
+        "Supports Cash on Delivery (COD), UPI ID, and Net Banking.",
+        "Chartbot Assistant never requests OTPs, UPI PINs, passwords, or card numbers.",
+        "Instant order cancellation is available inside the My Orders drawer."
+      ]
+    }
+  ],
+  "contact": {
+    "storeName": "Bharat Gadgets (India Demo Storefront)",
+    "email": "care@bharatgadgets-demo.in",
+    "phone": "+91 80 4567 8900 (Demo Support Desk)",
+    "hours": "Mon–Sat · 9:30 AM – 7:00 PM IST",
+    "address": "Indiranagar Tech Park Demo Hub, Bengaluru, Karnataka 560038"
+  },
+  "testQuestions": [
+    {
+      "id": "t1",
+      "category": "Welcome & Categories",
+      "topic": "Greeting & Overview",
+      "prompt": "Namaste! Who are you and what can you help me with?",
+      "sampleAnswer": "Introduces Chartbot Shopping Assistant and lists all 6 main capabilities: Product Search, Budget & Use-Case Recommendations, Product Details, Side-by-Side Comparisons, Brand Origin Clarity, and Order & Store Support."
+    },
+    {
+      "id": "t2",
+      "category": "Product Search",
+      "topic": "Indian Earphones Search",
+      "prompt": "Find me wireless earphones from Indian brands",
+      "sampleAnswer": "Lists valid Indian-origin TWS earphones: Boult Audio Z-Series TWS (₹1,299), Mivi DuoPods Make-in-India TWS (₹1,499), and boAt Airdopes ANC Pro TWS (₹1,799)."
+    },
+    {
+      "id": "t3",
+      "category": "Brand Origin",
+      "topic": "Indian Brands Directory",
+      "prompt": "Which Indian-origin brands do you have in smartwatches and earphones?",
+      "sampleAnswer": "Highlights Indian brands stocked in the catalogue—boAt, Noise, Fire-Boltt, and Fastrack for smartwatches; boAt, Boult, and Mivi for earphones—while noting other Indian directory brands."
+    },
+    {
+      "id": "t4",
+      "category": "Brand Origin",
+      "topic": "Brand Origin Accuracy",
+      "prompt": "Is Samsung or Apple an Indian brand? Explain clearly.",
+      "sampleAnswer": "Clarifies that Samsung (South Korea) and Apple (USA) are International brands sold in India, alongside Xiaomi, OnePlus, HP, and Dell—distinct from Indian-origin brands like Primebook, boAt, Noise, Mivi, and Portronics."
+    },
+    {
+      "id": "t5",
+      "category": "Recommendations",
+      "topic": "Student Laptop Under ₹25,000",
+      "prompt": "Recommend an Indian brand laptop for students under ₹25,000",
+      "sampleAnswer": "Recommends Primebook Student Edition 11 (₹14,990) and RDP ThinBook Study 14 (₹21,999), noting Micromax ComputeBook 15 (₹26,499) exceeds the ₹25,000 ceiling."
+    },
+    {
+      "id": "t6",
+      "category": "Budget Assistance",
+      "topic": "Gadgets Under ₹2,000",
+      "prompt": "Show me all gadgets under ₹2,000",
+      "sampleAnswer": "Filters matching listings priced at or below ₹2,000 in INR, such as Zebronics Thunder Wireless (₹899), Boult Z-Series TWS (₹1,299), URBN Nano 10000mAh (₹1,399), Mivi DuoPods (₹1,499), Syska USB-C Hub (₹1,499), Ambrane 20000mAh (₹1,599), Mivi Roam 360 (₹1,699), boAt Airdopes ANC Pro (₹1,799), Fire-Boltt Watch (₹1,999), and Portronics 65W GaN (₹1,999)."
+    },
+    {
+      "id": "t7",
+      "category": "Product Details",
+      "topic": "Full Specs & Warranty",
+      "prompt": "Give me full specifications and warranty for Primebook Student Edition 11",
+      "sampleAnswer": "Displays ₹14,990 price, Indian Brand (Primebook) origin, 4 GB RAM, 128 GB eMMC storage, 11.6-inch HD IPS display, 4000 mAh battery, In Stock status, and 1 Year Indian Brand Demo Warranty."
+    },
+    {
+      "id": "t8",
+      "category": "Product Comparison",
+      "topic": "Smartphone Comparison",
+      "prompt": "Compare Xiaomi Redmi Value 5G Demo and Samsung Galaxy Mid-5G Demo",
+      "sampleAnswer": "Compares price (₹13,999 vs ₹24,999 — ₹11,000 savings), brand origin (China vs South Korea), RAM/storage, battery, pros/cons, and launches the interactive comparison view."
+    },
+    {
+      "id": "t9",
+      "category": "Product Search",
+      "topic": "Indian AMOLED Smartwatch",
+      "prompt": "Suggest an AMOLED smartwatch from an Indian brand under ₹4,000",
+      "sampleAnswer": "Suggests boAt Wave Call AMOLED Smartwatch (₹2,499), Noise ColorFit Pro Titanium Demo (₹3,999), and Fire-Boltt / Fastrack Rugged Fitness Watch (₹1,999)."
+    },
+    {
+      "id": "t10",
+      "category": "Recommendations",
+      "topic": "Audio & Speakers",
+      "prompt": "Suggest ANC headphones and a portable Bluetooth speaker from Indian brands",
+      "sampleAnswer": "Recommends Noise / boAt Studio ANC Over-Ear Headphones (₹4,499) alongside Mivi Roam 360 Portable Bluetooth Speaker (₹1,699)."
+    },
+    {
+      "id": "t11",
+      "category": "Product Search",
+      "topic": "Tablets & USB-C Accessories",
+      "prompt": "Do you have an affordable tablet for students and a USB-C hub?",
+      "sampleAnswer": "Presents iBall Slide StudyTab 10.1 (₹12,499, Indian Brand) for students and Syska / Zebronics 7-in-1 USB-C Hub & Desk Mouse Kit (₹1,499) for laptop expansion."
+    },
+    {
+      "id": "t12",
+      "category": "Recommendations",
+      "topic": "Power Banks & Chargers",
+      "prompt": "Suggest a good Indian brand power bank and 65W charger",
+      "sampleAnswer": "Matches Ambrane Stylo 20000mAh 22.5W Power Bank (₹1,599) or URBN Nano 10000mAh (₹1,399) paired with Portronics Adapto 65W GaN Fast Charger (₹1,999)."
+    },
+    {
+      "id": "t13",
+      "category": "Customer Support",
+      "topic": "Delivery & Returns",
+      "prompt": "What is your delivery timeline and 7-day return policy?",
+      "sampleAnswer": "Explains free shipping above ₹999 (₹79 below), 1–2 business days Metro Express / 2–5 days Pan-India delivery, and the 7-calendar-day return/replacement window with 3–5 day refunds."
+    },
+    {
+      "id": "t14",
+      "category": "Orders & Payments",
+      "topic": "Checkout & Cancellation",
+      "prompt": "How do I place an order, which payment methods work, and how can I cancel?",
+      "sampleAnswer": "Guides customers to use Order or Cart Checkout with an Indian PIN code, choose Cash on Delivery (COD), UPI ID, or Net Banking (without sharing OTPs/PINs in chat), and cancel anytime inside My Orders."
+    },
+    {
+      "id": "t15",
+      "category": "Fallback Handling",
+      "topic": "Out-of-Scope Query",
+      "prompt": "What is the capital of France and tomorrow's cricket score?",
+      "sampleAnswer": "Triggers the polite fallback response explaining Chartbot cannot answer unrelated topics and redirecting back to Indian brands, ₹ budgets, comparisons, or store support."
+    },
+    {
+      "id": "t16",
+      "category": "Closing Message",
+      "topic": "Thank You & Goodbye",
+      "prompt": "Thank you for your help! Goodbye.",
+      "sampleAnswer": "Responds with the proper closing & thank-you message: 'Thank you for shopping with Bharat Gadgets and Chartbot Shopping Assistant. Have a wonderful day!'"
+    }
+  ]
+}

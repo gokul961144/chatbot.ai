@@ -1,0 +1,6 @@
+{
+  "name": "SmartShop AI",
+  "description": "AI-powered e-commerce electronics storefront and shopping assistant for product search, recommendations, comparisons, budget filtering, and customer support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
